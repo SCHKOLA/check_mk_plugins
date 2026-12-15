@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 
-from cmk.rulesets.v1 import Title, Help
 from cmk.rulesets.v1.form_specs import (
     Dictionary,
     DictElement,
@@ -9,7 +8,7 @@ from cmk.rulesets.v1.form_specs import (
     DefaultValue,
     Password,
 )
-from cmk.rulesets.v1.rule_specs import SpecialAgent, Topic
+from cmk.rulesets.v1.rule_specs import SpecialAgent, Topic, Help, Title
 
 
 def _formspec():
