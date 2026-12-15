@@ -13,15 +13,7 @@ def main():
     parser.add_argument("--port",     default=80,     type=int, help="HTTP-Port (Standard: 80)")
     args = parser.parse_args()
 
-    if args.password_id:
-        try:
-            from cmk.utils import password_store
-            password = password_store.extract(args.password_id)
-        except Exception as e:
-            sys.stderr.write(f"FEHLER: Passwort konnte nicht aus dem Password Store geladen werden: {e}\n")
-            sys.exit(1)
-    else:
-        password = args.password
+    password = args.password
 
     try:
         from reolinkapi import Camera

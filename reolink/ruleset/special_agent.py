@@ -7,7 +7,7 @@ from cmk.rulesets.v1.form_specs import (
     String,
     Integer,
     DefaultValue,
-    MigrateToIndividualOrStoredPassword,
+    Password,
 )
 from cmk.rulesets.v1.rule_specs import SpecialAgent, Topic
 
@@ -29,7 +29,7 @@ def _formspec():
             ),
             "password": DictElement(
                 required=True,
-                parameter_form=MigrateToIndividualOrStoredPassword(
+                parameter_form=Password(
                     title=Title("Passwort"),
                     help_text=Help(
                         "Passwort für die Kamera-Weboberfläche. "

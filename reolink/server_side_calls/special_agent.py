@@ -15,7 +15,7 @@ def _agent_arguments(params, host_config):
         command_arguments=[
             "--host",     host_config.primary_ip_config.address,
             "--user",     params["user"],
-            "--password", Secret(params["password"]),
+            "--password", params["password"].unsafe(),
             "--port",     str(params.get("port", 80)),
         ]
     )
