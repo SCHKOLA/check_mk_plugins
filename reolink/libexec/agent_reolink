@@ -32,7 +32,7 @@ def main():
 
     print("<<<reolink_info:sep(0)>>>")
     try:
-        dev_raw = cam.get_device_info()
+        dev_raw = cam.get_information()
         if isinstance(dev_raw, list) and dev_raw:
             value = dev_raw[0].get("value", dev_raw[0])
         else:
